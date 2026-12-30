@@ -6,7 +6,7 @@
   <img src="assets/banner-dark.svg" width="100%" alt="Tengiz Kiknadze, Senior iOS Developer. Swift, SwiftUI, UIKit and Swift Concurrency.">
 </picture>
 
-I'm **Tengiz Kiknadze**, a Senior iOS Developer in Tbilisi, Georgia. I've spent 6 years building iOS apps in Swift, SwiftUI and UIKit: a live crypto trading app, match-day dashboards for professional sports clubs and a vertical video feed for a social startup.
+I'm **Tengiz Kiknadze**, a Senior iOS Developer in Tbilisi, Georgia. I've spent 6 years building iOS apps in Swift, SwiftUI and UIKit: a live crypto trading app and a vertical video feed for a social startup.
 
 Plenty of people start apps. I have a habit of finishing them.
 
