@@ -10,7 +10,7 @@ Swift, SwiftUI, UIKit and Swift Concurrency. Based in Tbilisi, Georgia. Open to 
 
 I've been building iOS apps for 6 years. I started in 2020 as an intern at a cybersecurity group, writing MVVM modules for a live crypto trading app. Six months later I was leading the technical team. Nobody objected, so I kept going.
 
-Since then I've built match-day dashboards that coaching staff at professional sports clubs used during games, a TikTok-style video feed for a social startup, and three apps of my own that I designed, built and took through App Store review solo. I've also led UIKit to SwiftUI migrations on production apps. Nobody misses the storyboards.
+Since then I've built a TikTok-style video feed for a social startup, and three apps of my own that I designed, built and took through App Store review solo. I've also led UIKit to SwiftUI migrations on production apps. Nobody misses the storyboards.
 
 I care about two things more than most people find reasonable: architecture that still makes sense in its second year, and tests written before the code they cover. Neither is glamorous. Both are why I can refactor on a Friday.
 
@@ -38,9 +38,9 @@ Most of my hours currently go to backend, security and infrastructure on a live 
 
 ### Senior iOS Developer, sports technology platform · Aug 2023 to May 2025
 
-The client is under NDA. The product is a real-time event management and performance analysis platform used by professional sports clubs.
+The client is under NDA. The product is a real-time event management and performance analysis platform.
 
-- Built live match dashboards in SwiftUI and SpriteKit, fed over WebSockets, that coaching staff used during games. Latency budgets were tight, because a coach will not wait for a spinner.
+- Built live match dashboards in SwiftUI and SpriteKit, fed over WebSockets. Latency budgets were tight.
 - Shared ownership of the API contracts with the Android and backend teams (FastAPI, AWS), and brought a TensorFlow model's predictions into the iOS layer.
 - Tightened security with in-house key encryption and fewer third-party dependencies.
 
