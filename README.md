@@ -1,53 +1,45 @@
-<picture>
-  <source media="(min-width: 768px) and (prefers-color-scheme: dark)" srcset="assets/banner-dark-wide.svg">
-  <source media="(min-width: 768px) and (prefers-color-scheme: light)" srcset="assets/banner-light-wide.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img src="assets/banner-dark.svg" width="100%" alt="Tengiz Kiknadze, Senior iOS Developer. Swift, SwiftUI, UIKit and Swift Concurrency.">
-</picture>
+# Tengiz Kiknadze
 
-I'm **Tengiz Kiknadze**, a Senior iOS Developer in Tbilisi, Georgia. I've spent 6 years building iOS apps in Swift, SwiftUI and UIKit: a live crypto trading app and a vertical video feed for a social startup.
+**Senior iOS Developer and Architect | Fintech and Real-time Apps**
 
-Plenty of people start apps. I have a habit of finishing them.
+Tbilisi, Georgia | Open to remote work and relocation in Europe
 
-Right now most of my hours go to backend, security and infrastructure on a live crypto exchange. It is the heaviest work I've done so far. Real money has a way of sharpening your code review.
+I build native iPhone and iPad apps in Swift, SwiftUI and UIKit, with 6 years of experience and a focus on fintech and real-time products. I work across the full life of an app, from the first architecture decision to App Store review.
 
-That's the short version. [The long version](https://github.com/BoogieManN8/BoogieManN8/blob/main/ABOUT.md) has the full history, the stack and how I work.
+## Current work
 
-## Activity
+**Sfor, Senior iOS Developer and Architect.** I architect and build the native iPhone and iPad trading app of [Sfor](https://sfor.trade), a crypto exchange. It is written in UIKit with VIPER and covers live markets over WebSockets, TradingView charts, order entry and a wallet with two-factor withdrawals.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg">
-  <img src="assets/activity-dark.svg" width="100%" alt="GitHub activity of Tengiz Kiknadze over the last 12 months: contributions, commits, pull requests, code reviews and repositories, private work included as counts.">
-</picture>
+## Apps on the App Store
+
+| App | What it does | Built with |
+|:--|:--|:--|
+| [Miroa](https://apps.apple.com/us/app/miroa-private-video-journal/id6775486360) | Private video and voice journal with on-device transcription | Swift 6, SwiftUI, SwiftData, AVFoundation, StoreKit 2 |
+| [NovaThink](https://apps.apple.com/us/app/novathink-new-startup-ideas/id6761935846) | Turns startup ideas into project blueprints and business plans | SwiftUI, StoreKit 2, Firebase, FastAPI |
+
+I designed, built and released both on my own.
 
 ## Open source
 
-- [Networking](https://github.com/BoogieManN8/Networking) is a small Swift networking layer on URLSession and async/await. It has typed endpoints, a WebSocket client that lives in an actor and reconnects by itself, and zero dependencies.
-- [CustomRouting](https://github.com/BoogieManN8/CustomRouting) is a SwiftUI router that puts screens, alerts and modals behind one protocol.
+- [Networking](https://github.com/BoogieManN8/Networking): a Swift networking layer on URLSession and async/await, with typed endpoints, an actor-based WebSocket client that reconnects by itself, and no dependencies.
+- [CustomRouting](https://github.com/BoogieManN8/CustomRouting): a SwiftUI router that puts screens, sheets, alerts and modals behind one protocol.
 
-Most of my commits sit in private repositories under NDA. What you see on this profile is the trailer.
+Most of my work is in private repositories.
 
-## Stack
+## Technical skills
 
-| Area | What I use |
+| Area | Tools and practices |
 |:--|:--|
-| Every day | Swift, SwiftUI, UIKit, Swift Concurrency, Combine |
-| Architecture | VIPER, RIBs, TCA, MVVM-C, Clean Architecture, TDD |
-| Frameworks | StoreKit 2, AVFoundation, CloudKit, SwiftData, Core ML, Vision, WidgetKit |
-| Around the app | XCTest, Fastlane, GitHub Actions, REST, WebSockets, Firebase |
+| iOS | Swift 6, SwiftUI, UIKit, Swift Concurrency, Combine, Objective-C |
+| Apple frameworks | AVFoundation, StoreKit 2, SwiftData, Core Data, Speech, SpriteKit, Keychain, push notifications |
+| Architecture | VIPER, RIBs, MVVM, Coordinator, Clean Architecture, SOLID, modularization with Swift Package Manager |
+| Networking | REST, WebSockets, JWT, Firebase, LLM APIs |
+| Quality and delivery | Swift Testing, XCTest, XCUITest, TDD, Instruments, SwiftLint, Xcode Cloud, TestFlight |
 
-I've also led UIKit to SwiftUI migrations on production apps. Nobody misses the storyboards.
+## Leadership
 
-## Get in touch
+I have coordinated a 20-person team across backend, frontend and design, and introduced an agile routine of daily standups, weekly planning and progress reviews.
 
-I'm open to senior iOS roles, remote or in Europe. Relocation is fine. I pack light.
+## Contact
 
-Email is the quickest way to reach me: [tengizkiknadze8@gmail.com](mailto:tengizkiknadze8@gmail.com)
-
-<p align="center">
-<a href="mailto:tengizkiknadze8@gmail.com"><img src="assets/btn-email.svg" height="36" alt="Email Tengiz Kiknadze"></a>
-<a href="https://www.linkedin.com/in/tengiz-kiknadze/"><img src="assets/btn-linkedin.svg" height="36" alt="Tengiz Kiknadze on LinkedIn"></a>
-<a href="https://github.com/BoogieManN8/BoogieManN8/blob/main/ABOUT.md"><img src="assets/btn-long-version.svg" height="36" alt="The long version: full profile of Tengiz Kiknadze, Senior iOS Developer"></a>
-</p>
+[Email](mailto:tengizkiknadze8@gmail.com) | [LinkedIn](https://www.linkedin.com/in/tengiz-kiknadze/) | [App Store](https://apps.apple.com/us/developer/tengiz-kiknadze/id1860013061)
